@@ -21,7 +21,7 @@ export default {
         'Cuestionario de verificación de control y auditoría en procesos tributarios',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión normativa y la aplicación técnica de los procedimientos de control, auditoría y mejora en los procesos tributarios, conforme a la guía técnica y a la normativa fiscal vigente.',
+        '<b>Objetivo:</b> evaluar la comprensión normativa y la aplicación técnica de los procedimientos de control, auditoría y mejora en los procesos tributarios, conforme a la guía técnica y a la normativa fiscal vigente.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO.',

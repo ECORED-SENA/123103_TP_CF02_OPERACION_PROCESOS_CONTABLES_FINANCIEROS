@@ -893,7 +893,7 @@
                 li 
                   .lista-ol--cuadro__vineta
                     span 4
-                  | PlanMejora.
+                  | Plan Mejora.
                 li 
                   .lista-ol--cuadro__vineta
                     span 5
